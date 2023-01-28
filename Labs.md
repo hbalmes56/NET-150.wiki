@@ -16,3 +16,12 @@ Lab 2-1 (1.23.23):
 - To find cables you can click on the small lightening bolt at the bottom.
 - To access the command prompt you can go into the desktop part of the PC and select Command Prompt
 - To display all ports, type in netstat to the CMD
+
+Lab 2-2 (1.26.23)
+- For this lab we worked on finding MAC addresses and using Wireshark. Honestly, I feel as though this lab was a little confusing for me for some reason, as I wasn't sure I was finding the right information. I definitely want to look more into that. 
+- MAC addresses can be found using the command ipconfig /all
+- MAC address stands for Media Access Control. 
+- It identifies the NIC (Network Interface Card)
+- Block ID is the first 6 characters, and Device ID is the last 6 characters
+- Wireshark is a network monitoring tool that can be very helpful when opening certain packets
+- You can search for different protocols in Wireshark using the search bar to narrow down results.
