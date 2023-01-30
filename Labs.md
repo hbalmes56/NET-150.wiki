@@ -25,3 +25,10 @@ Lab 2-2 (1.26.23)
 - Block ID is the first 6 characters, and Device ID is the last 6 characters
 - Wireshark is a network monitoring tool that can be very helpful when opening certain packets
 - You can search for different protocols in Wireshark using the search bar to narrow down results.
+
+Lab 3-2 (1.30.23)
+- In this lab we worked with a partner to ping each others computer and find the MAC address associated with the source and destination. 
+- ARP (Address Resolution Protocol) maps a dynamic IP address to a permanent physical machine located in a LAN (Local Area Network).
+- I figured out my errors in the last lab, as I did not select the Ethernet 3 option, therefor not allowing me to see the ICMP options. 
+- When using Wireshark, be sure to start a capture, carry out your commands, and then stop the capture. 
+- When done with this, you can locate the source and destination MAC addresses under the ethernet tab at the bottom.
