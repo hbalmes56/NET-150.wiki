@@ -15,3 +15,9 @@ Lab 4-2 (2.9.23)
 - I needed to set up default gateways and IP addresses
 - I then pinged PC1 and PC2 from PC0
 I observed the MAC addresses from the ping going across the network.
+
+Lab 4-3 (2.11.23)
+- In this lab we set up a simple network using a router, server, laptop, and two switches
+- We used simulation mode to capture packets that were sent and received in the network
+- To save a configuration on a router, you can go into the config tab, then his save under the NVRAM tab
+- I struggled to find out how to turn on the ports on the router at first, so I will keep this in mind with future assignments. 
