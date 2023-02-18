@@ -21,3 +21,13 @@ Lab 4-3 (2.11.23)
 - We used simulation mode to capture packets that were sent and received in the network
 - To save a configuration on a router, you can go into the config tab, then his save under the NVRAM tab
 - I struggled to find out how to turn on the ports on the router at first, so I will keep this in mind with future assignments. 
+
+Lab 5-1 (2.17.23)
+- In this lab we put together 3 different networks that were able to communicate with each other
+- Unfortunately, my packet tracer would not let me ping one PC from one network to another PC from a different network (the packets failing at the router)
+- The second half of the lab made us install a sniffer to analyze the packets being sent. 
+- Since my pings were not working I installed the sniffer in a different spot
+- Hopefully if I were to completely re-do the lab the pings would work
+- We had to address what would be different if the sniffer was connected to a hub instead of a switch
+- I had to do research on that since my sniffer would not connect to either of them
+_ I attempted lots of troubleshooting but could not figure out why this was happening.
