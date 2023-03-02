@@ -31,3 +31,10 @@ Lab 5-1 (2.17.23)
 - We had to address what would be different if the sniffer was connected to a hub instead of a switch
 - I had to do research on that since my sniffer would not connect to either of them
 _ I attempted lots of troubleshooting but could not figure out why this was happening.
+
+Lab 6-2 (3.2.23)
+- In this lab we were creating a network with a subnet of /27 
+- Each IP needed to have a subnetting mask of 255.255.255.224
+- Although my ping was "host unreachable" it still went through
+- I was told not to worry about this as we would be covering it in the next class
+- I took pictures of the PDU table showing my pinging attempts.
