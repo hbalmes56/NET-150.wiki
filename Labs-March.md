@@ -14,4 +14,5 @@ Lab 7-2 pt2 (3.9.23)
 - This part of the lab we had to create a packet tracer network and set up IPs and Gateways and Subnets. 
 - It was very straightforward so I had a decent time setting it up, it just took some time
 - We changed the printer in the picture (engineering last) to a computer, so I had to change that before submitting
+- I think that this lab was good practice to subnetting as it made me work on it more and get more of a feel for it.
 - All of my pings were successful :)
