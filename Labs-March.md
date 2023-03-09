@@ -9,3 +9,9 @@ Lab 7-1 pt1 (3.9.23)
 - This lab was a class activity that was completed during class time; we needed to complete a chart on a network
 - Using the packet tracer snip, fill in the table on a google doc and submit.
 - Using the IP table, created the network
+
+Lab 7-2 pt2 (3.9.23)
+- This part of the lab we had to create a packet tracer network and set up IPs and Gateways and Subnets. 
+- It was very straightforward so I had a decent time setting it up, it just took some time
+- We changed the printer in the picture (engineering last) to a computer, so I had to change that before submitting
+- All of my pings were successful :)
