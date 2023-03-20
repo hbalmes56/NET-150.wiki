@@ -16,3 +16,10 @@ Lab 7-2 pt2 (3.9.23)
 - We changed the printer in the picture (engineering last) to a computer, so I had to change that before submitting
 - I think that this lab was good practice to subnetting as it made me work on it more and get more of a feel for it.
 - All of my pings were successful :)
+
+Lab 9-1 (3.20.23)
+- in this lab we were given a packet tracer file with a static routing setup
+- we had to configure the routers so they could communicate with one another via designated routes
+- I found this lab very easy to understand, as all you had to do is follow the paths and understand the destinations of the packets needing to be sent
+- When I set up all the routers, we needed to ping one PC from the other side of the network
+- My ping was successful and I was able to complete the lab with no problems
