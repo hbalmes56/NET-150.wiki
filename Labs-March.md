@@ -23,3 +23,4 @@ Lab 9-1 (3.20.23)
 - I found this lab very easy to understand, as all you had to do is follow the paths and understand the destinations of the packets needing to be sent
 - When I set up all the routers, we needed to ping one PC from the other side of the network
 - My ping was successful and I was able to complete the lab with no problems
+- There is also a way to set up the routes via CMD which is a little more straightforward
