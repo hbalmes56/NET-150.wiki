@@ -24,3 +24,9 @@ Lab 9-1 (3.20.23)
 - When I set up all the routers, we needed to ping one PC from the other side of the network
 - My ping was successful and I was able to complete the lab with no problems
 - There is also a way to set up the routes via CMD which is a little more straightforward
+
+Lab 10-1 (3.23.22)
+- this lab we had to understand RIP routing, which was a way to configure the routes that the routers will take to send and receive messages. 
+- I found this lab to be quite easy, as it was very straightforward on how to configure the networks in the router
+- All that needed to be done was to type the networks that were attached to the router
+- I had no problems pinging the PC0 from PC3 (which I think was supposed to be the other way around but it still works) and also was able to execute the command "show ip route"
