@@ -30,3 +30,12 @@ Lab 10-1 (3.23.22)
 - I found this lab to be quite easy, as it was very straightforward on how to configure the networks in the router
 - All that needed to be done was to type the networks that were attached to the router
 - I had no problems pinging the PC0 from PC3 (which I think was supposed to be the other way around but it still works) and also was able to execute the command "show ip route"
+
+Lab 9-2 (3.25.23)
+- In this lab we had to use our skills to create a network and use static routing to set up connection between computers.
+- The only challenge I still face with setting up these labs is subnetting, but I am slowly getting better at it and working on improving my skills with it.
+- I found the lab to be straightforward after I set up the chart, which was the hardest part for me
+- Overall I think that RIP routing is easier for me to understand and I would prefer to set up networks that way
+- My first tests were unsuccessful because I forgot a default gateway before pinging FinanceWest to FinanceEast
+- Using two routers was not that bad because the default gateway was just the other router
+- Edge routers are specialized routers located on a network boundary that enable internal networks to connect and communicate with external networks.
