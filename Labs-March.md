@@ -39,3 +39,11 @@ Lab 9-2 (3.25.23)
 - My first tests were unsuccessful because I forgot a default gateway before pinging FinanceWest to FinanceEast
 - Using two routers was not that bad because the default gateway was just the other router
 - Edge routers are specialized routers located on a network boundary that enable internal networks to connect and communicate with external networks.
+
+Lab 10-2 (3.25.23)
+- In this lab we needed to connect a network using both static and RIP router routes. 
+- I found this lab a little tricky at first because static routing was getting confusing but I figured it out
+- I think the VLAN was a little hard to understand and required me to watch a few videos to understand how to connect the VLANs to different ports
+- In the commands it said I was able to connect the VLANs to the different ports so hopefully that was correct.
+- I watched this video to get it: https://www.youtube.com/watch?v=GIJe5eWP9ZU 
+- I will look over the commands again and hopefully get a further grasp on what needs to be done to achieve a connection from VLANs to the ports in a switch.
