@@ -47,3 +47,11 @@ Lab 10-2 (3.25.23)
 - In the commands it said I was able to connect the VLANs to the different ports so hopefully that was correct.
 - I watched this video to get it: https://www.youtube.com/watch?v=GIJe5eWP9ZU 
 - I will look over the commands again and hopefully get a further grasp on what needs to be done to achieve a connection from VLANs to the ports in a switch.
+
+Lab 11-1 (3.27.23)
+- In this lab we had to create VLANs off of a pre-built network. 
+- VLANs were a little hard to understand at first, as I had to get my information from an outside source on YouTube.
+- With the description on how to set them up I was able to gain a better understanding on them.
+- When I set up my network and VLANs they were able to ping each other and I got a successful PDU of them
+- Had to do some research on “router-on-a-stick”
+- “One-armed router; a router that has a single physical or logical connection to a network. In VLANs, a router on a stick is one router that is connected to a switch with only one cable. Can perform IP routing between VLANs”
