@@ -53,5 +53,7 @@ Lab 11-1 (3.27.23)
 - VLANs were a little hard to understand at first, as I had to get my information from an outside source on YouTube.
 - With the description on how to set them up I was able to gain a better understanding on them.
 - When I set up my network and VLANs they were able to ping each other and I got a successful PDU of them
+- It was pretty simple to configure each cable to its designated port, which could be done under whichever wiring it needed to be. For example, the GigabitEthernet cables were made into Trunk ports.
+-Everything was connected with designated cables
 - Had to do some research on “router-on-a-stick”
 - “One-armed router; a router that has a single physical or logical connection to a network. In VLANs, a router on a stick is one router that is connected to a switch with only one cable. Can perform IP routing between VLANs”
